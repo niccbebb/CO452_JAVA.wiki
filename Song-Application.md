@@ -1,6 +1,7 @@
-# App02: Song Application.
+# Song Application.
 ## Description
-This is an app that stores and lists songs.
+This app contains the best music.
+The application is able to store and list the name of songs, artists name, and how many times it's been streamed in the UK.
 
 ## Features
 1. Add songs
