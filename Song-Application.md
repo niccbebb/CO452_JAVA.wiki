@@ -30,5 +30,5 @@ A Print out of all songs over a certain number of requested plays:
 1. Add more songs for a larger range of data.
 2. Would looks better with a GUI.
 3. Output songs by specific artists.
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+4. 
+5. Be able to remove more than 1 song in one run.
