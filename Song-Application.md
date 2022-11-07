@@ -11,6 +11,9 @@ The application is able to store and list the name of songs, artists name, and h
 3. Print songs
 
 ## Testing
+Menue Testing Screenshot:
+![Menue](https://github.com/niccbebb/CO452_JAVA/blob/main/src/SongsApp/MenuScreenshot.jpg)
+
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
