@@ -14,6 +14,16 @@ The application is able to store and list the name of songs, artists name, and h
 Menue Testing Screenshot:
 ![Menue](https://github.com/niccbebb/CO452_JAVA/blob/main/src/SongsApp/MenuScreenshot.jpg)
 
+Print List Screenshot:
+![List](https://github.com/niccbebb/CO452_JAVA/blob/main/src/SongsApp/PrintListScreenshot.jpg)
+
+Remove Song Screenshots:
+![Remove1](https://github.com/niccbebb/CO452_JAVA/blob/main/src/SongsApp/RemoveSongScreenshot.jpg)
+![Remove2](https://github.com/niccbebb/CO452_JAVA/blob/main/src/SongsApp/RemoveSongScreenshot2.jpg)
+
+A Print out of all songs over a certain number of requested plays:
+![PrintPlays](https://github.com/niccbebb/CO452_JAVA/blob/main/src/SongsApp/ListOfSongsPrintsOverCertainNumberOfPlaysScreenshot.jpg)
+
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
