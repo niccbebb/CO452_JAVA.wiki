@@ -8,12 +8,11 @@ This is an app that stores and lists songs.
 3. Print songs
 
 ## Testing
-![Imperial BMI Units](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI%20Classification%20Imperial.png)
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
+1. Add more songs for a larger range of data.
+2. Would looks better with a GUI.
+3. Output songs by specific artists.
 4. Improvement, Extension or limitation
 5. Improvement, Extension or limitation
